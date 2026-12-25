@@ -20,14 +20,20 @@ this is an early version, so save often n keep a copy of anything u care about.
 
 ## what it does
 
-- **channel rack**: every step gets its own volume, pan, note, chance n repeats, and each sound can loop at its own length
+- **channel rack**: every step gets its own volume, pan, note, chance n repeats, and each sound can loop at its own length. ur audio shows up in there too
+- **sidechain**: pick the kick n the 808 gets out of its way, one click. threshold, knee n ratio r right there
+- **key matcher**: hears what key ur sample is in n moves ur melodies into it. it can write down the chords or the melody too
 - **piano roll**: stamps chords, marks the notes in ur scale and shows the other sounds behind the one ur on
 - **playlist n mixer**: 10 effect slots on every track plus an eq
-- **plugins**: loads vst2, vst3 n clap, the old 32 bit ones too
+- **plugins**: loads vst2, vst3 n clap, the old 32 bit ones too. they all sit in one window n each gets a pic once uve opened it
+- **fls own plugins**: if u have fl studio, its synths n effects load in here too
 - **fl studio projects**: opens flp files, plus the zip n zlp ones with the sounds inside
+- **ableton sets**: opens als n alc files. thats new, so tell me if one looks off
 - **drum kits**: pick a folder n it sorts the kicks, snares, hats and 808s for u
+- **tempo n key**: finds the bpm n key of ur samples n fits em to the project
+- **chopping**: finds the loops in a song, cuts em up n u play the pieces on ur keyboard
 - **sounds**: trim, fade, stretch, pitch, slice or reverse em. ur file never gets changed
-- **built in**: a synth, drums and 17 effects. it plays soundfonts too
+- **built in**: a synth w an arpeggio, drums and 18 effects. it plays soundfonts too
 - **saves as**: wav, mp3, flac or midi
 - **windows**: pull any panel out n put it on another screen
 - **themes**: 22 of em, most with a light n a dark side, or make ur own
@@ -35,12 +41,14 @@ this is an early version, so save often n keep a copy of anything u care about.
 | | |
 |---|---|
 | ![the channel rack](pics/fermata-rack.webp) | ![the piano roll](pics/fermata-roll.webp) |
+| ![the sidechain](pics/fermata-sidechain.webp) | ![the key matcher](pics/fermata-key.webp) |
 | ![the mixer](pics/fermata-mixer.webp) | ![the dark theme](pics/fermata-dark.webp) |
 
 ## good to know
 
 - 64 bit windows only. its only been run on one windows 11 pc so far
-- fl studios own instruments dont come with a project, so those parts get the closest sound fermata has
+- fls own plugins only work if fl studio is on ur pc, they dont come with fermata. dashboard, fl mobile n sakura only run in fl itself. with no fl those parts get the closest sound fermata has
+- if a huge fl project crackles, set fls plugins to fewer in settings, plugins
 - saving mp3 n flac needs [ffmpeg](https://ffmpeg.org/) on ur pc
 - the first time u open it, it looks thru ur plugin folders. that can take a few minutes
 - it asks holdonquietly.com if theres a new version. it sends the version u have n a random number the installer made up, nothing about u or ur projects. u can turn that off in settings
