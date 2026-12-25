@@ -47,7 +47,7 @@ this is an early version, so save often n keep a copy of anything u care about.
 
 ## how its made
 
-all rust. the window is drawn with [egui](https://github.com/emilk/egui) n [wgpu](https://github.com/gfx-rs/wgpu) on direct3d 12, sound goes thru [cpal](https://github.com/RustAudio/cpal). every open source part it uses is listed in `Other licences.txt`, which comes with the app.
+its written in rust. the window is drawn with [egui](https://github.com/emilk/egui) n [wgpu](https://github.com/gfx-rs/wgpu) on direct3d 12, sound goes thru [cpal](https://github.com/RustAudio/cpal). every open source part it uses is listed in `Other licences.txt`, which comes with the app.
 
 this repo is js the downloads for now, the code isnt up.
 
