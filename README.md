@@ -32,10 +32,12 @@ this is an early version, so save often n keep a copy of anything u care about.
 - **drum kits**: pick a folder n it sorts the kicks, snares, hats and 808s for u
 - **tempo n key**: finds the bpm n key of ur samples n fits em to the project
 - **chopping**: finds the loops in a song, cuts em up n u play the pieces on ur keyboard
+- **songs from links**: paste a youtube, soundcloud or bandcamp link up top n get it as a wav or mp3, or right in ur song. only take what ur allowed to use
 - **sounds**: trim, fade, stretch, pitch, slice or reverse em. ur file never gets changed
 - **built in**: a synth w an arpeggio, drums and 18 effects. it plays soundfonts too
 - **saves as**: wav, mp3, flac or midi
 - **windows**: pull any panel out n put it on another screen
+- **discord**: ur friends see what ur doing, the tempo n the key. u can turn it off
 - **themes**: 22 of em, most with a light n a dark side, or make ur own
 
 | | |
@@ -49,9 +51,10 @@ this is an early version, so save often n keep a copy of anything u care about.
 - 64 bit windows only. its only been run on one windows 11 pc so far
 - fls own plugins only work if fl studio is on ur pc, they dont come with fermata. dashboard, fl mobile n sakura only run in fl itself. with no fl those parts get the closest sound fermata has
 - if a huge fl project crackles, set fls plugins to fewer in settings, plugins
-- saving mp3 n flac needs [ffmpeg](https://ffmpeg.org/) on ur pc
+- saving mp3 n flac needs [ffmpeg](https://ffmpeg.org/) on ur pc, n songs from links need [yt-dlp](https://github.com/yt-dlp/yt-dlp). `winget install yt-dlp.yt-dlp` in windows terminal gets u both. if links stop working one day, run `yt-dlp -U`
 - the first time u open it, it looks thru ur plugin folders. that can take a few minutes
 - it asks holdonquietly.com if theres a new version. it sends the version u have n a random number the installer made up, nothing about u or ur projects. u can turn that off in settings
+- if discord is open, it shows ur in fermata, what ur doing, the tempo n the key. the songs name stays off till u turn it on. settings, discord turns all of it off
 
 ## how its made
 
