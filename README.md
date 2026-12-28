@@ -23,9 +23,10 @@ this is an early version, so save often n keep a copy of anything u care about.
 - **channel rack**: every step gets its own volume, pan, note, chance n repeats, and each sound can loop at its own length. ur audio shows up in there too
 - **sidechain**: pick the kick n the 808 gets out of its way, one click. threshold, knee n ratio r right there
 - **key matcher**: hears what key ur sample is in n moves ur melodies into it. it can write down the chords or the melody too
-- **piano roll**: stamps chords, marks the notes in ur scale and shows the other sounds behind the one ur on
+- **vocal to midi**: ur plugin plays what an acapella sings, every note or js one chord a bar. it needs a clean vocal w nothing behind it
+- **piano roll**: stamps chords, marks the notes in ur scale and shows the other sounds behind the one ur on. the lock keeps every note in key
 - **playlist n mixer**: 10 effect slots on every track plus an eq
-- **plugins**: loads vst2, vst3 n clap, the old 32 bit ones too. they all sit in one window n each gets a pic once uve opened it
+- **plugins**: loads vst2, vst3 n clap, the old 32 bit ones too. they all sit in one window n each gets a pic once uve opened it. ur typing keys play em
 - **fls own plugins**: if u have fl studio, its synths n effects load in here too
 - **fl studio projects**: opens flp files, plus the zip n zlp ones with the sounds inside
 - **ableton sets**: opens als n alc files. thats new, so tell me if one looks off
@@ -33,6 +34,7 @@ this is an early version, so save often n keep a copy of anything u care about.
 - **tempo n key**: finds the bpm n key of ur samples n fits em to the project
 - **chopping**: finds the loops in a song, cuts em up n u play the pieces on ur keyboard
 - **songs from links**: paste a youtube, soundcloud or bandcamp link up top n get it as a wav or mp3, or right in ur song. only take what ur allowed to use
+- **flips**: 14 distortion vibes for sampling, like crushed tape n blown speakers
 - **sounds**: trim, fade, stretch, pitch, slice or reverse em. ur file never gets changed
 - **built in**: a synth w an arpeggio, drums and 18 effects. it plays soundfonts too
 - **saves as**: wav, mp3, flac or midi
@@ -44,7 +46,8 @@ this is an early version, so save often n keep a copy of anything u care about.
 |---|---|
 | ![the channel rack](pics/fermata-rack.webp) | ![the piano roll](pics/fermata-roll.webp) |
 | ![the sidechain](pics/fermata-sidechain.webp) | ![the key matcher](pics/fermata-key.webp) |
-| ![the mixer](pics/fermata-mixer.webp) | ![the dark theme](pics/fermata-dark.webp) |
+| ![vocal to midi](pics/fermata-vocal.webp) | ![the mixer](pics/fermata-mixer.webp) |
+| ![the dark theme](pics/fermata-dark.webp) | |
 
 ## good to know
 
