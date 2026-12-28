@@ -24,6 +24,7 @@ this is an early version, so save often n keep a copy of anything u care about.
 - **sidechain**: pick the kick n the 808 gets out of its way, one click. threshold, knee n ratio r right there
 - **key matcher**: hears what key ur sample is in n moves ur melodies into it. it can write down the chords or the melody too
 - **vocal to midi**: ur plugin plays what an acapella sings, every note or js one chord a bar. it needs a clean vocal w nothing behind it
+- **parts from notes**: turns a vocal or a melody u already have into chords, a bass line, harmonies or an arp, n u pick the rhythm
 - **piano roll**: stamps chords, marks the notes in ur scale and shows the other sounds behind the one ur on. the lock keeps every note in key
 - **playlist n mixer**: 10 effect slots on every track plus an eq
 - **plugins**: loads vst2, vst3 n clap, the old 32 bit ones too. they all sit in one window n each gets a pic once uve opened it. ur typing keys play em
@@ -46,8 +47,8 @@ this is an early version, so save often n keep a copy of anything u care about.
 |---|---|
 | ![the channel rack](pics/fermata-rack.webp) | ![the piano roll](pics/fermata-roll.webp) |
 | ![the sidechain](pics/fermata-sidechain.webp) | ![the key matcher](pics/fermata-key.webp) |
-| ![vocal to midi](pics/fermata-vocal.webp) | ![the mixer](pics/fermata-mixer.webp) |
-| ![the dark theme](pics/fermata-dark.webp) | |
+| ![vocal to midi](pics/fermata-vocal.webp) | ![chords n a bass line made from a melody](pics/fermata-parts.webp) |
+| ![the mixer](pics/fermata-mixer.webp) | ![the dark theme](pics/fermata-dark.webp) |
 
 ## good to know
 
